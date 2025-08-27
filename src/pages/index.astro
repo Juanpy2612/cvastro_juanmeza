@@ -1,0 +1,316 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Juan Pablo Meza - CV">
+  <main>
+    <header>
+      <div class="name-section">
+        <h1>Juan Pablo Meza Román</h1>
+        <p class="title">Desarrollador Web</p>
+      </div>
+      <div class="contact-section">
+        <p>Tampico, México · <a href="mailto:jpmeza1008@gmail.com">jpmeza1008@gmail.com</a> · <a href="https://github.com/juanpy2612" target="_blank">github.com/juanpy2612</a></p>
+      </div>
+      <p class="summary">
+        Más de 2 años de experiencia en desarrollo web y diseño UI/UX. Especializado en tecnologías frontend y bases de datos,
+        con un enfoque en la creación de soluciones eficientes y escalables para negocios locales.
+      </p>
+    </header>
+
+    <section>
+      <h2>EXPERIENCIA PROFESIONAL</h2>
+      
+      <div class="experience-entry">
+        <div class="experience-header">
+          <div class="experience-title">
+            <h3>Diseñador de logos</h3>
+            <p class="location">Tampico, México</p>
+          </div>
+          <p class="date">Agosto 2023 - Septiembre 2024</p>
+        </div>
+        <ul>
+          <li>Diseño de identidad visual para empresas locales utilizando Adobe Photoshop y Figma, logrando una mejoraen la percepción de marca de los clientes</li>
+          <li>Implementación de principios de diseño UI/UX en proyectos digitales, resultando en un aumento de retención de usuarios</li>
+          <li>Desarrollo de guías de estilo y sistemas de diseño para garantizar la consistencia visual en todas las aplicaciones</li>
+        </ul>
+      </div>
+
+      <div class="experience-entry">
+        <div class="experience-header">
+          <div class="experience-title">
+            <h3>Auxiliar Contable</h3>
+            <p class="location">Tampico, México</p>
+          </div>
+          <p class="date">Enero 2024 - Agosto 2025</p>
+        </div>
+        <ul>
+          <li>Manipulación de datos contables mediante scripts en Excel y SQL, reduciendo el tiempo de procesamiento</li>
+          <li>Desarrollo de dashboards y reportes automatizados para el análisis de datos financieros</li>
+          <li>Comunicación y atención a clientes para la resolución de dudas y problemas</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="two-columns">
+      <section>
+        <h2>PROYECTOS DESTACADOS</h2>
+        <div class="project-entry">
+          <div class="project-title">
+            <h3>Sistema de Renta de Vehículos</h3>
+            <p class="tech">Laravel · PHP · MySQL</p>
+          </div>
+          <ul>
+            <li>Plataforma web completa con gestión de reservas, inventario y panel administrativo</li>
+            <li>Integración de sistema de pagos y autenticación de usuarios</li>
+            <li>Implementación de diseño responsivo y optimización de rendimiento</li>
+          </ul>
+        </div>
+
+        <div class="project-entry">
+          <h3>Sistema de Punto de Venta</h3>
+          <p class="tech">Java · MySQL</p>
+          <ul>
+            <li>Aplicación de escritorio para gestión de ventas e inventario en tiempo real</li>
+            <li>Sistema de facturación y reportes automatizados</li>
+            <li>Integración con APIs de proveedores y sistema de alertas</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>EDUCACIÓN</h2>
+        <div class="education-entry">
+          <h3>Ingeniería en Sistemas Computacionales</h3>
+          <p class="institution">Universidad Autónoma de Tamaulipas</p>
+          <p class="date">En curso</p>
+        </div>
+
+        <div class="education-entry">
+          <h3>Técnico Programador Analista</h3>
+          <p class="institution">CBTIS 103</p>
+          <p class="date">2023</p>
+        </div>
+
+        <h2 class="skills-header">HABILIDADES TÉCNICAS</h2>
+        <div class="skills-section">
+          <div class="skill-category">
+            <h3>Desarrollo</h3>
+            <p>HTML/CSS, PHP, Java, MySQL, Laravel</p>
+          </div>
+          <div class="skill-category">
+            <h3>Diseño</h3>
+            <p>Adobe Photoshop, Figma, UI/UX Design</p>
+          </div>
+        </div>
+
+        <h2 class="skills-header">IDIOMAS</h2>
+        <div class="skills-section">
+          <p>Español (Nativo), Inglés (Avanzado)</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+<style>
+  main {
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+    color: #1a202c;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  header {
+    margin-bottom: 2rem;
+  }
+
+  .name-section h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+
+  .name-section .title {
+    font-size: 1.25rem;
+    color: #4a5568;
+    margin: 0.5rem 0 0;
+    font-weight: 500;
+  }
+
+  .contact-section {
+    margin-top: 0.5rem;
+    color: #4a5568;
+  }
+
+  .contact-section a {
+    color: #2b6cb0;
+    text-decoration: none;
+  }
+
+  .contact-section a:hover {
+    text-decoration: underline;
+  }
+
+  .summary {
+    margin-top: 1.5rem;
+    color: #4a5568;
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 95%;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a202c;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.5rem;
+    margin: 2rem 0 1.5rem;
+  }
+
+  .experience-entry {
+    margin-bottom: 1.5rem;
+  }
+
+  .experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+  }
+
+  .experience-title h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0;
+  }
+
+  .location {
+    color: #4a5568;
+    font-size: 0.9rem;
+    margin: 0.2rem 0;
+  }
+
+  .date {
+    color: #718096;
+    font-size: 0.9rem;
+  }
+
+  ul {
+    margin: 0.5rem 0;
+    padding-left: 1.2rem;
+  }
+
+  li {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+  }
+
+  .two-columns {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 3rem;
+    margin-top: 2rem;
+  }
+
+  .project-entry {
+    margin-bottom: 1.5rem;
+  }
+
+  .tech {
+    color: #2b6cb0;
+    font-size: 0.9rem;
+    margin: 0.2rem 0 0.5rem;
+  }
+
+  .education-entry {
+    margin-bottom: 1rem;
+  }
+
+  .education-entry h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0;
+  }
+
+  .institution {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin: 0.2rem 0;
+  }
+
+  .skills-header {
+    margin-top: 2rem;
+  }
+
+  .skills-section {
+    margin-bottom: 1.5rem;
+  }
+
+  .skill-category {
+    margin-bottom: 1rem;
+  }
+
+  .skill-category h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0 0 0.3rem;
+  }
+
+  .skill-category p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    main {
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .two-columns {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .experience-header {
+      flex-direction: column;
+    }
+
+    .date {
+      margin-top: 0.2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+    }
+  }
+
+  @media print {
+    main {
+      margin: 0;
+      padding: 2rem;
+    }
+
+    .contact-section a {
+      color: #1a202c;
+    }
+
+    .tech {
+      color: #4a5568;
+    }
+  }
+</style>
+
+
